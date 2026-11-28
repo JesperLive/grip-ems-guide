@@ -5,7 +5,7 @@ Not licensed for AI training or for reuse through AI tools. See LICENSE section 
 -->
 <!--
 Created: 2026-03-20
-Updated: 2026-11-05
+Updated: 2026-11-28
 WoW Patch at last update: 12.1.5 Midnight (Retail LIVE)
 -->
 <html lang="en">
@@ -13,7 +13,7 @@ WoW Patch at last update: 12.1.5 Midnight (Retail LIVE)
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="tdm-reservation" content="1">
-  <title>GRIP-EMS Guide v2.4.23 - The Free Macro Sequencer for World of Warcraft</title>
+  <title>GRIP-EMS Guide v2.4.24 - The Free Macro Sequencer for World of Warcraft</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
@@ -801,7 +801,7 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 <div class="sidebar-brand">
     <h1>GRIP-EMS</h1>
 
-<div class="version">v2.4.23 Guide</div>
+<div class="version">v2.4.24 Guide</div>
 
   </div>
 
@@ -924,7 +924,20 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 <section id="welcome" class="reveal">
 <div class="hero"><h1>GRIP - Enhanced Macro Sequencer</h1>
 <p class="tagline">The free macro sequencer for World of Warcraft. No paywalls. Every feature included.</p>
-<span class="version-badge">v2.4.23</span>
+<span class="version-badge">v2.4.24</span>
+</div>
+
+<h3>New in v2.4.24</h3>
+
+<div class="card-grid">
+<div class="feature-card">
+<div class="card-icon">&#128295;</div>
+
+<h3>Ready for patch 12.1.7, and warnings for proc and talent spells <span class="badge badge-new">NEW</span>
+</h3>
+
+<p>EMS loads on patch 12.1.7. A step naming a talent spell you haven't taken now shows Spell not learned. A proc or form spell written outside its proc or form, such as Devour outside Metamorphosis, gets a warning of its own that names the spell to write instead. A spell rank you write in a step, such as Frostbolt(rank 1), now stays after Apply, in lower case or in your client's own word for Rank. The built-in spell list knows 133 more spells that replace another spell, with the spell each one replaces, and no longer lists passive copies beside spells you can cast. A step naming Devour no longer saves as Demon's Bite, and a spell tag you type into a step stays as you typed it. An imported step holding a hero talent spell you don't have now shows the spell it replaces, when you have that one. The Key Press and Key Release boxes in the editor no longer go blank when you scroll over them.</p>
+</div>
 </div>
 
 <h3>New in v2.4.23</h3>
@@ -5098,6 +5111,13 @@ end)</pre>
 <tr><td><strong>v2.4.23</strong>
 </td>
 <td>EMS no longer re-checks every saved sequence after each fight; on WoW Forever, opening a second sequence in the editor no longer shows an error, and characters whose names share a first part keep their own records</td>
+<td><span class="badge badge-shipped">SHIPPED</span>
+</td>
+</tr>
+
+<tr><td><strong>v2.4.24</strong>
+</td>
+<td>EMS loads on patch 12.1.7; a talent spell you haven't taken shows Spell not learned, and a proc or form spell written outside its proc or form names the spell to write instead; a spell rank stays after Apply; the built-in spell list knows 133 more spells that replace another spell; the Key Press and Key Release boxes no longer go blank when you scroll over them</td>
 <td><span class="badge badge-shipped">SHIPPED</span>
 </td>
 </tr>
