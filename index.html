@@ -5,7 +5,7 @@ Not licensed for AI training or for reuse through AI tools. See LICENSE section 
 -->
 <!--
 Created: 2026-03-20
-Updated: 2026-11-28
+Updated: 2026-12-01
 WoW Patch at last update: 12.1.5 Midnight (Retail LIVE)
 -->
 <html lang="en">
@@ -2162,7 +2162,7 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 
 <li>Metadata editor: Author, Description, Help Text, Help Link</li>
 
-<li>Sort button that cycles the sequence list through A-Z, Class and Recent</li>
+<li>Sort button that cycles the sequence list through A-Z, Class and Recent; Class groups the list under a header for each class and spec</li>
 
 <li>Side-by-side sequence comparison with colour-coded diff</li>
 
@@ -2242,7 +2242,7 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 
 <div id="ed-context" class="tab-panel">
 <p>Configure which contexts (raid, dungeon, PvP, etc.) activate this sequence version. See the <a href="#context">Context System</a>
- section for the full list of 53 context types.</p>
+ section for the full list of 57 context types.</p>
 
 <ul>
 <li>Collapsible groups, each with <strong>All</strong> and <strong>None</strong> buttons</li>
@@ -2622,7 +2622,7 @@ Phase 4: Stored Recommendations</h4>
 <section id="context" class="reveal">
 <h2>Context System</h2>
 
-<p>GRIP-EMS detects 53 context types across 6 groups. When you enter a raid, dungeon, arena, battleground, or delve, the addon automatically switches to the matching sequence version if one exists.</p>
+<p>GRIP-EMS detects 57 context types across 6 groups. When you enter a raid, dungeon, arena, battleground, or delve, the addon automatically switches to the matching sequence version if one exists.</p>
 
 <h3>Context Types</h3>
 
@@ -2672,6 +2672,7 @@ Phase 4: Stored Recommendations</h4>
 <span class="context-tag">Nokhudon Proving Grounds</span>
 <span class="context-tag">Maldraxxus Coliseum</span>
 <span class="context-tag">The Robodrome</span>
+<span class="context-tag">Cage of Carnage</span>
 </div>
 
 <h4>Battleground Maps</h4>
@@ -2689,6 +2690,9 @@ Phase 4: Stored Recommendations</h4>
 <span class="context-tag">Silvershard Mines</span>
 <span class="context-tag">Seething Shore</span>
 <span class="context-tag">Wintergrasp</span>
+<span class="context-tag">Strand of the Ancients</span>
+<span class="context-tag">Deephaul Ravine</span>
+<span class="context-tag">Slayer's Rise</span>
 </div>
 
 <h4>Other</h4>
@@ -2713,7 +2717,7 @@ Phase 4: Stored Recommendations</h4>
 
 <h3>Fallback Chains</h3>
 
-<p>If no exact context match exists, the system falls back through a priority chain. For example, Mythic+ (High Key) falls back to Mythic+ (Mid Key), then Mythic+ (Low Key), Mythic+, Mythic Dungeon, Heroic Dungeon and Normal Dungeon, and then the default version. The editor shows a visual fallback chain indicator.</p>
+<p>If no exact context match exists, the system falls back through a priority chain. For example, Mythic+ (High Key) falls back to Mythic+ (Mid Key), then Mythic+ (Low Key), Mythic+, Mythic Dungeon, Heroic Dungeon and Normal Dungeon, and then the default version. An arena or battleground map ticked for a version is used in rated play too, and there the map falls back to the rated mode first: in Solo Shuffle on Nagrand Arena, the chain is Nagrand Arena, Solo Shuffle, Rated Arena, Arena, Battleground. The editor shows a visual fallback chain indicator.</p>
 </section>
 
 <section id="import" class="reveal">
@@ -3149,7 +3153,7 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 
 <h3>Profile Map Editor</h3>
 
-<p>Maps each of the 53 context keys to a CVar profile. When the context system detects a zone change, the matching profile activates automatically.</p>
+<p>Maps each of the 57 context keys to a CVar profile. When the context system detects a zone change, the matching profile activates automatically.</p>
 
 <h3>Fix Controls</h3>
 
@@ -3469,7 +3473,7 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 <div class="hotspot-desc" id="hs5-desc" style="left: 55%; top: 75%">
 <h4>Conditions Tab</h4>
 
-<p>Pick which contexts (raid, dungeon, PvP, etc.) activate this sequence version. 53 context types in collapsible groups, each with All and None buttons.</p>
+<p>Pick which contexts (raid, dungeon, PvP, etc.) activate this sequence version. 57 context types in collapsible groups, each with All and None buttons.</p>
 </div>
 
 <div class="hotspot" id="hs6" style="left: 15%; top: 75%" onclick="toggleHotspot('hs6')">6</div>
