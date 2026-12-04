@@ -5,8 +5,8 @@ Not licensed for AI training or for reuse through AI tools. See LICENSE section 
 -->
 <!--
 Created: 2026-03-20
-Updated: 2026-12-01
-WoW Patch at last update: 12.1.5 Midnight (Retail LIVE)
+Updated: 2026-12-04 (12.1.7 patch line; 2026-12-01)
+WoW Patch at last update: 12.1.7 Midnight (Retail LIVE)
 -->
 <html lang="en">
 <head>
@@ -2717,6 +2717,10 @@ Phase 4: Stored Recommendations</h4>
 
 <p>In the editor's Conditions tab, tick the content each version should run in. Each group has <strong>All</strong> and <strong>None</strong> buttons for the version you are viewing, and a line names the current context. A version pinned with Make live runs everywhere, and its ticks apply once it is unpinned.</p>
 
+<h3>A Version for Each Specialization <span class="badge badge-new">NEW</span></h3>
+
+<p>At the top of the Conditions tab, the <strong>Version per specialization</strong> section lists the specs of the sequence's class, each with a version choice that starts at <strong>None</strong>. The spec you play now is marked. In a spec with a version chosen, that version runs ahead of every context tick, and only a pinned version wins over it; with None, the ticks decide as before. The order is: a pinned version, then the version chosen for your spec, then the ticked context and its fallback chain, then the default version. Changing spec switches to that spec's version, and deleting a version clears the specs that chose it.</p>
+
 <h3>Fallback Chains</h3>
 
 <p>If no exact context match exists, the system falls back through a priority chain. For example, Mythic+ (High Key) falls back to Mythic+ (Mid Key), then Mythic+ (Low Key), Mythic+, Mythic Dungeon, Heroic Dungeon and Normal Dungeon, and then the default version. An arena or battleground map ticked for a version is used in rated play too, and there the map falls back to the rated mode first: in Solo Shuffle on Nagrand Arena, the chain is Nagrand Arena, Solo Shuffle, Rated Arena, Arena, Battleground. The editor shows a visual fallback chain indicator.</p>
@@ -2748,6 +2752,10 @@ Phase 4: Stored Recommendations</h4>
 
 <li>Compare option: side-by-side diff against the existing sequence</li>
 </ul>
+
+<h3>Import as a Version <span class="badge badge-new">NEW</span></h3>
+
+<p>Each sequence row's action button also offers <strong>Add as version</strong>, which lists your sequences of the same class. Pick one and every version of the imported sequence lands after its versions, named after the imported sequence. Each keeps its author: the version picker, the editor and the text export show who it is by, and your sequence's signature covers it. If the imported sequence names a spec your sequence has no version for, the menu offers to use the new version in that spec, ticked; if that spec already has one, the offer starts unticked. The imported sequence's context ticks, keybinds and hold settings are not carried. A sequence whose author does not allow sharing shows the option disabled, with the reason, and can come in only as its own sequence. The export string does not change, so every published string imports as before.</p>
 
 <h3>Collection Import</h3>
 
