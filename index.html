@@ -5,7 +5,7 @@ Not licensed for AI training or for reuse through AI tools. See LICENSE section 
 -->
 <!--
 Created: 2026-03-20
-Updated: 2026-12-04 (the Variants tab's steps box and Copy from version; earlier the same day a version per talent build and the full order of which version runs; 12.1.7 patch line; 2026-12-01)
+Updated: 2026-12-04 (EMS v2.4.25 follow-up 1: the New in v2.4.25 card credits Rottn for the Class sort headers, and the card and the talent build section say a build's version follows a few seconds after the switch; earlier the same day EMS v2.4.25: the version markers read v2.4.25, a New in v2.4.25 card above v2.4.24 and a v2.4.25 roadmap row above Next; earlier the same day the Variants tab's steps box and Copy from version; earlier the same day a version per talent build and the full order of which version runs; 12.1.7 patch line; 2026-12-01)
 WoW Patch at last update: 12.1.7 Midnight (Retail LIVE)
 -->
 <html lang="en">
@@ -13,7 +13,7 @@ WoW Patch at last update: 12.1.7 Midnight (Retail LIVE)
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="tdm-reservation" content="1">
-  <title>GRIP-EMS Guide v2.4.24 - The Free Macro Sequencer for World of Warcraft</title>
+  <title>GRIP-EMS Guide v2.4.25 - The Free Macro Sequencer for World of Warcraft</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
@@ -801,7 +801,7 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 <div class="sidebar-brand">
     <h1>GRIP-EMS</h1>
 
-<div class="version">v2.4.24 Guide</div>
+<div class="version">v2.4.25 Guide</div>
 
   </div>
 
@@ -924,7 +924,20 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 <section id="welcome" class="reveal">
 <div class="hero"><h1>GRIP - Enhanced Macro Sequencer</h1>
 <p class="tagline">The free macro sequencer for World of Warcraft. No paywalls. Every feature included.</p>
-<span class="version-badge">v2.4.24</span>
+<span class="version-badge">v2.4.25</span>
+</div>
+
+<h3>New in v2.4.25</h3>
+
+<div class="card-grid">
+<div class="feature-card">
+<div class="card-icon">&#128260;</div>
+
+<h3>Versions by spec and talent build, and imports as versions <span class="badge badge-new">NEW</span>
+</h3>
+
+<p>You can now choose a version of a sequence for each specialization in the Conditions tab, and changing spec switches to that spec's version. Requested by KeilMe. You can also choose a version for each saved talent build of the spec you play, and a few seconds after you switch talent builds, the sequence switches to that build's version, which runs ahead of the spec's. Requested by Pershizzle, Joonie and Daxo. The import window can add a sequence as versions of one of your own sequences of the same class, and each version keeps its author. Requested by KeilMe. The Class sort of the sequence list groups your sequences under a header for each class and spec. Requested by Rottn. Each Shift, Ctrl or Alt variant on the Variants tab has a box for its steps, and Copy from version fills it with a version's steps. Your own sequences no longer read as Tampered when someone imports them. Buttons, labels, headings, status lines, chat messages and prompts read in your language, and some descriptions shown when you point at a setting still read in English. A sequence you export from v2.4.25 with a version per specialization, a version per talent build or versions added from someone else's sequence reads as Tampered in v2.4.24, which drops those choices. Strings made before v2.4.25 import as they did. Editing a variant on the Variants tab or with /gems variants now marks your own sequence Modified, as any other edit does.</p>
+</div>
 </div>
 
 <h3>New in v2.4.24</h3>
@@ -2724,7 +2737,7 @@ Phase 4: Stored Recommendations</h4>
 
 <h3>A Version for Each Talent Build <span class="badge badge-new">NEW</span></h3>
 
-<p>Under the spec section, the <strong>Version per talent build</strong> section lists the saved talent builds of the spec you play now by name, each with a version choice that starts at <strong>None</strong>. The build you are on is marked. While a build with a version chosen is active, that version runs ahead of the spec's version and every context tick, and only a pinned version wins over it. Switching talent builds switches to that build's version, and deleting a version clears the builds that chose it. The Starter Build takes no version of its own. Sequences are shared by every character on your profile while talent builds belong to one character, so a build of another character, a build of another spec and a build you deleted keep their saved name, marked as not available, and can be set back to None.</p>
+<p>Under the spec section, the <strong>Version per talent build</strong> section lists the saved talent builds of the spec you play now by name, each with a version choice that starts at <strong>None</strong>. The build you are on is marked. While a build with a version chosen is active, that version runs ahead of the spec's version and every context tick, and only a pinned version wins over it. A few seconds after you switch talent builds, the sequence switches to that build's version, and deleting a version clears the builds that chose it. The Starter Build takes no version of its own. Sequences are shared by every character on your profile while talent builds belong to one character, so a build of another character, a build of another spec and a build you deleted keep their saved name, marked as not available, and can be set back to None.</p>
 
 <h3>Which Version Runs</h3>
 
@@ -5149,6 +5162,13 @@ end)</pre>
 <tr><td><strong>v2.4.24</strong>
 </td>
 <td>EMS loads on patch 12.1.7; a talent spell you haven't taken shows Spell not learned, and a proc or form spell written outside its proc or form names the spell to write instead; a spell rank stays after Apply; the built-in spell list knows 133 more spells that replace another spell; the Key Press and Key Release boxes no longer go blank when you scroll over them</td>
+<td><span class="badge badge-shipped">SHIPPED</span>
+</td>
+</tr>
+
+<tr><td><strong>v2.4.25</strong>
+</td>
+<td>A version of a sequence for each specialization and for each talent build; an imported sequence can join one of your own as versions; the Class sort groups the sequence list under class and spec headers; each Shift, Ctrl or Alt variant has a box for its steps; your own sequences no longer read as Tampered when someone imports them; buttons, labels, headings, status lines, chat messages and prompts read in your language</td>
 <td><span class="badge badge-shipped">SHIPPED</span>
 </td>
 </tr>
