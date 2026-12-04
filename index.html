@@ -5,7 +5,7 @@ Not licensed for AI training or for reuse through AI tools. See LICENSE section 
 -->
 <!--
 Created: 2026-03-20
-Updated: 2026-12-04 (12.1.7 patch line; 2026-12-01)
+Updated: 2026-12-04 (a version per talent build and the full order of which version runs; 12.1.7 patch line; 2026-12-01)
 WoW Patch at last update: 12.1.7 Midnight (Retail LIVE)
 -->
 <html lang="en">
@@ -2719,7 +2719,23 @@ Phase 4: Stored Recommendations</h4>
 
 <h3>A Version for Each Specialization <span class="badge badge-new">NEW</span></h3>
 
-<p>At the top of the Conditions tab, the <strong>Version per specialization</strong> section lists the specs of the sequence's class, each with a version choice that starts at <strong>None</strong>. The spec you play now is marked. In a spec with a version chosen, that version runs ahead of every context tick, and only a pinned version wins over it; with None, the ticks decide as before. The order is: a pinned version, then the version chosen for your spec, then the ticked context and its fallback chain, then the default version. Changing spec switches to that spec's version, and deleting a version clears the specs that chose it.</p>
+<p>At the top of the Conditions tab, the <strong>Version per specialization</strong> section lists the specs of the sequence's class, each with a version choice that starts at <strong>None</strong>. The spec you play now is marked. In a spec with a version chosen, that version runs ahead of every context tick, and only a pinned version wins over it; with None, the ticks decide as before. Changing spec switches to that spec's version, and deleting a version clears the specs that chose it.</p>
+
+<h3>A Version for Each Talent Build <span class="badge badge-new">NEW</span></h3>
+
+<p>Under the spec section, the <strong>Version per talent build</strong> section lists the saved talent builds of the spec you play now by name, each with a version choice that starts at <strong>None</strong>. The build you are on is marked. While a build with a version chosen is active, that version runs ahead of the spec's version and every context tick, and only a pinned version wins over it. Switching talent builds switches to that build's version, and deleting a version clears the builds that chose it. The Starter Build takes no version of its own. Sequences are shared by every character on your profile while talent builds belong to one character, so a build of another character, a build of another spec and a build you deleted keep their saved name, marked as not available, and can be set back to None.</p>
+
+<h3>Which Version Runs</h3>
+
+<p>EMS picks the first of these that names a version the sequence still has:</p>
+
+<ol>
+<li>A version pinned with Make live</li>
+<li>The version chosen for your active talent build</li>
+<li>The version chosen for your spec</li>
+<li>The version ticked for the current context, then its fallback chain</li>
+<li>The default version</li>
+</ol>
 
 <h3>Fallback Chains</h3>
 
