@@ -5,7 +5,7 @@ Not licensed for AI training or for reuse through AI tools. See LICENSE section 
 -->
 <!--
 Created: 2026-03-20
-Updated: 2026-12-15 (EMS v2.4.26: the version markers read v2.4.26, a New in v2.4.26 card above v2.4.25 and a v2.4.26 roadmap row above Next; 2026-12-04 EMS v2.4.25 follow-up 1: the New in v2.4.25 card credits Rottn for the Class sort headers, and the card and the talent build section say a build's version follows a few seconds after the switch; earlier the same day EMS v2.4.25: the version markers read v2.4.25, a New in v2.4.25 card above v2.4.24 and a v2.4.25 roadmap row above Next; earlier the same day the Variants tab's steps box and Copy from version; earlier the same day a version per talent build and the full order of which version runs; 12.1.7 patch line; 2026-12-01)
+Updated: 2026-12-15 (EMS v2.4.27: the version markers read v2.4.27, a New in v2.4.27 card above v2.4.26 and a v2.4.27 roadmap row above Next; earlier the same day EMS v2.4.26: the version markers read v2.4.26, a New in v2.4.26 card above v2.4.25 and a v2.4.26 roadmap row above Next; 2026-12-04 EMS v2.4.25 follow-up 1: the New in v2.4.25 card credits Rottn for the Class sort headers, and the card and the talent build section say a build's version follows a few seconds after the switch; earlier the same day EMS v2.4.25: the version markers read v2.4.25, a New in v2.4.25 card above v2.4.24 and a v2.4.25 roadmap row above Next; earlier the same day the Variants tab's steps box and Copy from version; earlier the same day a version per talent build and the full order of which version runs; 12.1.7 patch line; 2026-12-01)
 WoW Patch at last update: 12.1.7 Midnight (Retail LIVE)
 -->
 <html lang="en">
@@ -13,7 +13,7 @@ WoW Patch at last update: 12.1.7 Midnight (Retail LIVE)
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="tdm-reservation" content="1">
-  <title>GRIP-EMS Guide v2.4.26 - The Free Macro Sequencer for World of Warcraft</title>
+  <title>GRIP-EMS Guide v2.4.27 - The Free Macro Sequencer for World of Warcraft</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
@@ -801,7 +801,7 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 <div class="sidebar-brand">
     <h1>GRIP-EMS</h1>
 
-<div class="version">v2.4.26 Guide</div>
+<div class="version">v2.4.27 Guide</div>
 
   </div>
 
@@ -924,7 +924,20 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 <section id="welcome" class="reveal">
 <div class="hero"><h1>GRIP - Enhanced Macro Sequencer</h1>
 <p class="tagline">The free macro sequencer for World of Warcraft. No paywalls. Every feature included.</p>
-<span class="version-badge">v2.4.26</span>
+<span class="version-badge">v2.4.27</span>
+</div>
+
+<h3>New in v2.4.27</h3>
+
+<div class="card-grid">
+<div class="feature-card">
+<div class="card-icon">&#128295;</div>
+
+<h3>Steps cast when a spell's ranks are spelled two ways <span class="badge badge-new">NEW</span>
+</h3>
+
+<p>A step from someone else's sequence now casts when the ranks of its spell carry two spellings in your client's language. In v2.4.26, EMS named the spell in a step by the exact rank the sequence was saved with. In French on WoW Forever, some ranks of Flash of Light are spelled Eclair lumineux and others have an accent on the first E, so a paladin who knew only ranks of the first spelling got a step that cast nothing. EMS now names such a step by the highest rank of that spell you know. A step whose rank you know, or whose spell you do not know at any rank, keeps its own name.</p>
+</div>
 </div>
 
 <h3>New in v2.4.26</h3>
@@ -5189,6 +5202,13 @@ end)</pre>
 <tr><td><strong>v2.4.26</strong>
 </td>
 <td>WoW Forever has a spell list of its own, built from build 1.60.1.71427, with names in all eleven languages; the retail spell list uses the spell data of patch 12.1.7 and adds Blackout Kick, Hammer of Wrath and Chrono Flames; the login notice about the spell list appears only when a new patch arrives; a plugin that changed Reset on Combat End before v2.4.25 no longer turns that setting back on when you turn the plugin off</td>
+<td><span class="badge badge-shipped">SHIPPED</span>
+</td>
+</tr>
+
+<tr><td><strong>v2.4.27</strong>
+</td>
+<td>A step from someone else's sequence casts when the ranks of its spell carry two spellings in your client's language, such as Flash of Light in French on WoW Forever: EMS names the step by the highest rank of that spell you know</td>
 <td><span class="badge badge-shipped">SHIPPED</span>
 </td>
 </tr>
