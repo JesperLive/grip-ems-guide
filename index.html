@@ -5,7 +5,7 @@ Not licensed for AI training or for reuse through AI tools. See LICENSE section 
 -->
 <!--
 Created: 2026-03-20
-Updated: 2026-12-25 (EMS v2.4.29: the version markers read v2.4.29, a New in v2.4.29 grid above v2.4.28 and a v2.4.29 roadmap row above Next; 2026-12-25 EMS v2.4.28: the version markers read v2.4.28, a New in v2.4.28 grid above v2.4.27 and a v2.4.28 roadmap row above Next; the Migration, Import and Export, P2P Sharing and Plugin API sections say what v2.4.28 does, and two colours match the addon's default palette; 2026-12-24 the Migration section and the /gems migrate row say what comes over; 2026-12-15 EMS v2.4.27: the version markers read v2.4.27, a New in v2.4.27 card above v2.4.26 and a v2.4.27 roadmap row above Next; earlier the same day EMS v2.4.26: the version markers read v2.4.26, a New in v2.4.26 card above v2.4.25 and a v2.4.26 roadmap row above Next; 2026-12-04 EMS v2.4.25 follow-up 1: the New in v2.4.25 card credits Rottn for the Class sort headers, and the card and the talent build section say a build's version follows a few seconds after the switch; earlier the same day EMS v2.4.25: the version markers read v2.4.25, a New in v2.4.25 card above v2.4.24 and a v2.4.25 roadmap row above Next; earlier the same day the Variants tab's steps box and Copy from version; earlier the same day a version per talent build and the full order of which version runs; 12.1.7 patch line; 2026-12-01)
+Updated: 2026-12-25 (EMS v2.4.30: the version markers read v2.4.30, a New in v2.4.30 grid above v2.4.29 and a v2.4.30 roadmap row above Next; the Keybindings section says what plays from an action bar, and the Migration and Macro Stub texts and the glossary say that the macro casts; EMS v2.4.29: the version markers read v2.4.29, a New in v2.4.29 grid above v2.4.28 and a v2.4.29 roadmap row above Next; 2026-12-25 EMS v2.4.28: the version markers read v2.4.28, a New in v2.4.28 grid above v2.4.27 and a v2.4.28 roadmap row above Next; the Migration, Import and Export, P2P Sharing and Plugin API sections say what v2.4.28 does, and two colours match the addon's default palette; 2026-12-24 the Migration section and the /gems migrate row say what comes over; 2026-12-15 EMS v2.4.27: the version markers read v2.4.27, a New in v2.4.27 card above v2.4.26 and a v2.4.27 roadmap row above Next; earlier the same day EMS v2.4.26: the version markers read v2.4.26, a New in v2.4.26 card above v2.4.25 and a v2.4.26 roadmap row above Next; 2026-12-04 EMS v2.4.25 follow-up 1: the New in v2.4.25 card credits Rottn for the Class sort headers, and the card and the talent build section say a build's version follows a few seconds after the switch; earlier the same day EMS v2.4.25: the version markers read v2.4.25, a New in v2.4.25 card above v2.4.24 and a v2.4.25 roadmap row above Next; earlier the same day the Variants tab's steps box and Copy from version; earlier the same day a version per talent build and the full order of which version runs; 12.1.7 patch line; 2026-12-01)
 WoW Patch at last update: 12.1.7 Midnight (Retail LIVE)
 -->
 <html lang="en">
@@ -13,7 +13,7 @@ WoW Patch at last update: 12.1.7 Midnight (Retail LIVE)
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="tdm-reservation" content="1">
-  <title>GRIP-EMS Guide v2.4.29 - The Free Macro Sequencer for World of Warcraft</title>
+  <title>GRIP-EMS Guide v2.4.30 - The Free Macro Sequencer for World of Warcraft</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
@@ -803,7 +803,7 @@ tr:hover td { background: rgba(235, 86, 110, 0.04); }
 <div class="sidebar-brand">
     <h1>GRIP-EMS</h1>
 
-<div class="version">v2.4.29 Guide</div>
+<div class="version">v2.4.30 Guide</div>
 
   </div>
 
@@ -926,7 +926,29 @@ tr:hover td { background: rgba(235, 86, 110, 0.04); }
 <section id="welcome" class="reveal">
 <div class="hero"><h1>GRIP - Enhanced Macro Sequencer</h1>
 <p class="tagline">The free macro sequencer for World of Warcraft. No paywalls. Every feature included.</p>
-<span class="version-badge">v2.4.29</span>
+<span class="version-badge">v2.4.30</span>
+</div>
+
+<h3>New in v2.4.30</h3>
+
+<div class="card-grid">
+<div class="feature-card">
+<div class="card-icon">&#9876;</div>
+
+<h3>Your action bar casts <span class="badge badge-new">NEW</span>
+</h3>
+
+<p>The macro of a sequence now plays from an action bar. A click on it, or the key of that bar button, casts the current step and moves to the next one, with the step's conditions and targets, and with items. It used to move on and cast nothing. With Shift, Ctrl or Alt held it plays that variant. Your macros change by themselves at your next login and stay in their slots.</p>
+</div>
+
+<div class="feature-card">
+<div class="card-icon">&#128273;</div>
+
+<h3>The lines that need the key are marked <span class="badge badge-new">NEW</span>
+</h3>
+
+<p>From a bar the game casts spells and uses items, and nothing else. <code>/castsequence</code>, <code>/startattack</code>, <code>/targetenemy</code>, <code>/run</code> and a cast at your cursor need the key that you set in EMS, unless every step begins or ends with the line: then the macro runs it. While the macro is on a bar, the Steps tab marks the steps that a press plays in part or not at all, and the tooltip names the lines. See <a href="#keybinds">Keybindings</a>.</p>
+</div>
 </div>
 
 <h3>New in v2.4.29</h3>
@@ -2213,7 +2235,7 @@ tr:hover td { background: rgba(235, 86, 110, 0.04); }
 <li>Read the report in chat. It names what came over, each action bar button that now runs by its key, and what stayed behind with the reason</li>
 </ol>
 
-<p>Your keys come along for each spec and talent loadout, and so does the key of an action bar button that ran a sequence. A key you already use in EMS stays yours. The button itself gets the sequence's macro, which shows the step but cannot cast. EMS puts these macros only on the bars of the spec and loadout you are playing, so switch to another one and migrate again for the rest. You can migrate again later: a sequence that an earlier migration brought over stays as it is, also under a new name, and a macro you edited keeps your text.</p>
+<p>Your keys come along for each spec and talent loadout, and so does the key of an action bar button that ran a sequence. A key you already use in EMS stays yours. The button itself gets the sequence's macro, which casts the step on a click. The key plays every line, while a click leaves out a line such as <code>/castsequence</code>. EMS puts these macros only on the bars of the spec and loadout you are playing, so switch to another one and migrate again for the rest. You can migrate again later: a sequence that an earlier migration brought over stays as it is, also under a new name, and a macro you edited keeps your text.</p>
 
 <h3>When its data is closed</h3>
 
@@ -2288,7 +2310,7 @@ tr:hover td { background: rgba(235, 86, 110, 0.04); }
 
 <h3>Macro Stub</h3>
 
-<p>Each sequence creates a SecureActionButton at load time. This is the button that WoW fires when you press the keybind. The addon updates its macro text each keypress to point to the current step. The sequence's macro stub is a character macro, named with <code>GEMS:</code> in front. On an action bar it shows the current step, but it cannot cast: the game does not let one macro press a button that runs another. The key you set in EMS runs the sequence.</p>
+<p>Each sequence creates a SecureActionButton at load time. This is the button that WoW fires when you press the keybind. The addon updates its macro text each keypress to point to the current step. The sequence's macro stub is a character macro, named with <code>GEMS:</code> in front. On an action bar it shows the current step, and a press casts it. The key you set in EMS also runs the lines that the game keeps from a bar button; <a href="#keybinds">Keybindings</a> lists them.</p>
 
 <h3>Variables</h3>
 
@@ -3191,9 +3213,47 @@ Phase 4: Stored Recommendations</h4>
 
 <p>Controller and gamepad keybinds are supported with ConsolePort detection. If you use a gamepad, GRIP-EMS detects ConsolePort and maps binds to controller buttons. Clear a button that runs a sequence in the game's own key bindings of that character, or ConsolePort can take it back.</p>
 
+<h3>Play From an Action Bar</h3>
+
+<p>Each sequence has a character macro, named with <code>GEMS:</code> in front. Put it on a bar and press it, by a click or by the key of that bar button: it casts the current step and moves to the next one. A bar button and a key that you set in EMS share one step counter, so you can use both.</p>
+
+<table>
+<tr><th>What a step holds</th>
+<th>From the bar</th>
+</tr>
+
+<tr><td><code>/cast</code>, <code>/spell</code> and <code>/use</code> with a spell, an item or a slot number</td>
+<td>Cast, with their conditions and targets, up to five in one press</td>
+</tr>
+
+<tr><td>Key Press and Key Release</td>
+<td>Run with each press, as far as the 255 characters of the macro go. The casts and target lines of Key Release stay with the key when a step can stop the key before it or change its target. Those of both stay with the key when a step is so long that the key runs it without them</td>
+</tr>
+
+<tr><td>A line without a cast that every step begins or ends with, such as <code>/startattack</code></td>
+<td>Runs with each press, since EMS puts it into the macro</td>
+</tr>
+
+<tr><td>A Shift, Ctrl or Alt variant</td>
+<td>Plays while you hold the modifier. One with a Key Press or Key Release of its own needs the key</td>
+</tr>
+
+<tr><td><code>/castsequence</code>, <code>/castrandom</code>, a cast at your cursor, <code>/targetenemy</code> and other lines that cast or pick a target by themselves</td>
+<td>Need the key. The bar casts nothing that stands behind such a line in the step, because the key would have cast or targeted there first</td>
+</tr>
+
+<tr><td><code>/startattack</code>, <code>/petattack</code>, <code>/cancelaura</code>, <code>/run</code> and other commands that only some steps have</td>
+<td>Need the key. The casts beside them work</td>
+</tr>
+</table>
+
+<p>While the macro is on a bar, the Steps tab puts <code>[+Key]</code> in front of a step that a press plays in part, and <code>[Key]</code> in front of one from which it casts nothing. The tooltip of the step names the lines. The Repair window lists them for the whole sequence, and the Health Check names a sequence that needs a key for them and has none.</p>
+
+<p>A press of the macro counts as a left click. With Left Click among your reset modifiers, each press goes back to the first step. The game does not tell a macro which of the two Shift keys you hold, so from the bar a reset by the left one comes with the right one too, and the same goes for Ctrl and Alt.</p>
+
 <h3>How Macro Stubs Work</h3>
 
-<p>Each sequence has a SecureActionButton, and its macro stub is a character macro named with <code>GEMS:</code> in front. On an action bar the stub shows the step and casts nothing, so a sequence needs a key. When you bind a key, GRIP-EMS points that key at the button. The binding is a temporary override. It never touches your saved WoW keybinds. In vehicles and pet battles the overrides suspend automatically; while skyriding, keys stay live for dismount-to-cast when Auto Dismount in Flight is on (see Skyriding above).</p>
+<p>Each sequence has a SecureActionButton, and its macro stub is a character macro named with <code>GEMS:</code> in front. The stub clicks that button, and up to four small helper buttons for the further casts of a step. The game runs no macro text of a button inside a macro, so EMS hands the button the spell or the item itself. When you bind a key, GRIP-EMS points that key at the button. The binding is a temporary override. It never touches your saved WoW keybinds. In vehicles and pet battles the overrides suspend automatically; while skyriding, keys stay live for dismount-to-cast when Auto Dismount in Flight is on (see Skyriding above).</p>
 </section>
 
 <section id="accessibility" class="reveal">
@@ -5396,6 +5456,13 @@ end)</pre>
 </td>
 </tr>
 
+<tr><td><strong>v2.4.30</strong>
+</td>
+<td>The macro of a sequence casts from an action bar, by a click or by the key of the bar button, with conditions, targets, items and the Shift, Ctrl and Alt variants, where it used to show the step only; the Steps tab, the Repair window and the Health Check name the lines that only the key can run</td>
+<td><span class="badge badge-shipped">SHIPPED</span>
+</td>
+</tr>
+
 <tr><td><strong>Next</strong>
 </td>
 <td>Accessibility verification pass, locale translation batches</td>
@@ -5472,7 +5539,7 @@ end)</pre>
 
 <div class="glossary-term"><strong>Macro Stub</strong>
 
-<p>A character macro, named with GEMS: in front, that shows the step of its sequence on an action bar and casts nothing there. The sequence itself runs on a SecureActionButton that is created at load time, and keybinds attach to that button.</p>
+<p>A character macro, named with GEMS: in front, that shows the step of its sequence on an action bar and casts it when you press it. The sequence itself runs on a SecureActionButton that is created at load time, and keybinds attach to that button.</p>
 </div>
 
 <div class="glossary-term"><strong>Off-GCD</strong>
