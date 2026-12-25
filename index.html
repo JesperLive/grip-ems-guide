@@ -5,7 +5,7 @@ Not licensed for AI training or for reuse through AI tools. See LICENSE section 
 -->
 <!--
 Created: 2026-03-20
-Updated: 2026-12-24 (the Migration section and the /gems migrate row say what comes over; 2026-12-15 EMS v2.4.27: the version markers read v2.4.27, a New in v2.4.27 card above v2.4.26 and a v2.4.27 roadmap row above Next; earlier the same day EMS v2.4.26: the version markers read v2.4.26, a New in v2.4.26 card above v2.4.25 and a v2.4.26 roadmap row above Next; 2026-12-04 EMS v2.4.25 follow-up 1: the New in v2.4.25 card credits Rottn for the Class sort headers, and the card and the talent build section say a build's version follows a few seconds after the switch; earlier the same day EMS v2.4.25: the version markers read v2.4.25, a New in v2.4.25 card above v2.4.24 and a v2.4.25 roadmap row above Next; earlier the same day the Variants tab's steps box and Copy from version; earlier the same day a version per talent build and the full order of which version runs; 12.1.7 patch line; 2026-12-01)
+Updated: 2026-12-25 (EMS v2.4.28: the version markers read v2.4.28, a New in v2.4.28 grid above v2.4.27 and a v2.4.28 roadmap row above Next; the Migration, Import and Export, P2P Sharing and Plugin API sections say what v2.4.28 does, and two colours match the addon's default palette; 2026-12-24 the Migration section and the /gems migrate row say what comes over; 2026-12-15 EMS v2.4.27: the version markers read v2.4.27, a New in v2.4.27 card above v2.4.26 and a v2.4.27 roadmap row above Next; earlier the same day EMS v2.4.26: the version markers read v2.4.26, a New in v2.4.26 card above v2.4.25 and a v2.4.26 roadmap row above Next; 2026-12-04 EMS v2.4.25 follow-up 1: the New in v2.4.25 card credits Rottn for the Class sort headers, and the card and the talent build section say a build's version follows a few seconds after the switch; earlier the same day EMS v2.4.25: the version markers read v2.4.25, a New in v2.4.25 card above v2.4.24 and a v2.4.25 roadmap row above Next; earlier the same day the Variants tab's steps box and Copy from version; earlier the same day a version per talent build and the full order of which version runs; 12.1.7 patch line; 2026-12-01)
 WoW Patch at last update: 12.1.7 Midnight (Retail LIVE)
 -->
 <html lang="en">
@@ -13,23 +13,25 @@ WoW Patch at last update: 12.1.7 Midnight (Retail LIVE)
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="tdm-reservation" content="1">
-  <title>GRIP-EMS Guide v2.4.27 - The Free Macro Sequencer for World of Warcraft</title>
+  <title>GRIP-EMS Guide v2.4.28 - The Free Macro Sequencer for World of Warcraft</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
 
+/* The colours below mirror UI.Presets.Default in ems/UI/Util.lua. --accent is its accent and --warning-red its
+   textError. Test/test_theme_util_colour_mirror.lua compares them. */
 :root {
   --bg-deep: #0d0d1a;
   --bg-main: #1a1a2e;
   --bg-panel: #16213e;
   --bg-input: #0f1729;
-  --accent: #e94560;
+  --accent: #eb566e;
   --grip-green: #00cc66;
   --text-primary: #eeeeff;
   --text-secondary: #ababc3;
   --border: #2a2a4a;
   --keybind-gold: #ffd700;
-  --warning-red: #ff4444;
+  --warning-red: #ff9797;
   --tip-blue: #4488ff;
   --coming-soon: #cc8800;
   --shipped-green: #00cc66;
@@ -145,13 +147,13 @@ pre {
 }
 .nav-link:hover {
   color: var(--text-primary);
-  background: rgba(233, 69, 96, 0.05);
+  background: rgba(235, 86, 110, 0.05);
   text-decoration: none;
 }
 .nav-link.active {
   color: var(--accent);
   border-left-color: var(--accent);
-  background: rgba(233, 69, 96, 0.08);
+  background: rgba(235, 86, 110, 0.08);
 }
 
 /* ---- Content ---- */
@@ -256,7 +258,7 @@ td {
   border-bottom: 1px solid var(--border);
   vertical-align: top;
 }
-tr:hover td { background: rgba(233, 69, 96, 0.04); }
+tr:hover td { background: rgba(235, 86, 110, 0.04); }
 .cmd-example { color: var(--text-secondary); font-size: 0.8rem; font-style: italic; }
 
 /* ---- Tabs ---- */
@@ -306,7 +308,7 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
   align-items: center;
   transition: background 0.2s ease;
 }
-.collapsible-toggle:hover { background: rgba(233, 69, 96, 0.06); }
+.collapsible-toggle:hover { background: rgba(235, 86, 110, 0.06); }
 .coll-arrow {
   font-size: 0.7rem;
   transition: transform 0.2s ease;
@@ -374,11 +376,11 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 }
 .hotspot:hover, .hotspot.active {
   transform: scale(1.15);
-  box-shadow: 0 0 12px rgba(233, 69, 96, 0.5);
+  box-shadow: 0 0 12px rgba(235, 86, 110, 0.5);
 }
 @keyframes hotspot-pulse {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(233, 69, 96, 0.4); }
-  50% { box-shadow: 0 0 0 8px rgba(233, 69, 96, 0); }
+  0%, 100% { box-shadow: 0 0 0 0 rgba(235, 86, 110, 0.4); }
+  50% { box-shadow: 0 0 0 8px rgba(235, 86, 110, 0); }
 }
 .hotspot-desc {
   display: none;
@@ -576,7 +578,7 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
   align-items: center;
   justify-content: center;
   z-index: 50;
-  box-shadow: 0 4px 12px rgba(233, 69, 96, 0.3);
+  box-shadow: 0 4px 12px rgba(235, 86, 110, 0.3);
   transition: transform 0.2s ease, opacity 0.2s ease;
 }
 .back-to-top:hover { transform: scale(1.1); }
@@ -601,7 +603,7 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 .hero .version-badge {
   display: inline-block;
   padding: 4px 14px;
-  background: rgba(233, 69, 96, 0.15);
+  background: rgba(235, 86, 110, 0.15);
   border: 1px solid var(--accent);
   border-radius: 20px;
   font-size: 0.85rem;
@@ -668,7 +670,7 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
   align-items: center;
   transition: background 0.2s ease;
 }
-.faq-q:hover { background: rgba(233, 69, 96, 0.06); }
+.faq-q:hover { background: rgba(235, 86, 110, 0.06); }
 .faq-a {
   display: none;
   padding: 0.75rem 1rem;
@@ -801,7 +803,7 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 <div class="sidebar-brand">
     <h1>GRIP-EMS</h1>
 
-<div class="version">v2.4.27 Guide</div>
+<div class="version">v2.4.28 Guide</div>
 
   </div>
 
@@ -924,7 +926,47 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 <section id="welcome" class="reveal">
 <div class="hero"><h1>GRIP - Enhanced Macro Sequencer</h1>
 <p class="tagline">The free macro sequencer for World of Warcraft. No paywalls. Every feature included.</p>
-<span class="version-badge">v2.4.27</span>
+<span class="version-badge">v2.4.28</span>
+</div>
+
+<h3>New in v2.4.28</h3>
+
+<div class="card-grid">
+<div class="feature-card">
+<div class="card-icon">&#127873;</div>
+
+<h3>Your sequences are yours, wherever you made them <span class="badge badge-new">NEW</span>
+</h3>
+
+<p>Migrate reads what current versions of your previous sequencer save: your sequences with your own changes, your variables and macros, the keys of each spec and loadout, and your settings. Where a button on your action bars ran a sequence, EMS puts that sequence's macro into the same slot. A report in chat names what stayed behind, and why. From WoW patch 12.2 on, that data can be closed to other addons, and <code>/gems migrate</code> then shows you another way in. Happy holidays from GRIP.</p>
+</div>
+
+<div class="feature-card">
+<div class="card-icon">&#128230;</div>
+
+<h3>Paste it, whatever it is <span class="badge badge-new">NEW</span>
+</h3>
+
+<p>The import window opens the sealed strings that websites export and finds every string in a pasted post. Strings from before Midnight and sequences pasted as a Lua table import too. If blocks, Lua expressions, macros and variables come over whole. An imported sequence presses in the order its author built, with its pauses and the sequences it plays. A newer copy adds its new versions to the sequence you have. Lua code from an import runs only after you have read it in one window and allowed it.</p>
+</div>
+
+<div class="feature-card">
+<div class="card-icon">&#128269;</div>
+
+<h3>A warning for spells that never cast <span class="badge badge-new">NEW</span>
+</h3>
+
+<p>The game stops a step at its first spell on the global cooldown, so a second one below it in the same step never goes off. The Repair window now names both. Comment lines in a step stay out of the game, the record button counts its spells again, and popup editors with unsaved changes each ask about them. Every tooltip speaks your language now.</p>
+</div>
+
+<div class="feature-card">
+<div class="card-icon">&#129521;</div>
+
+<h3>The step list does what you see <span class="badge badge-new">NEW</span>
+</h3>
+
+<p>In a sequence with blocks, every button and key acts on the step or block you see picked, what you type is saved, and Undo brings back a step you deleted. What you save or import in a fight stays, and Discard throws your changes away. Sequences with Russian, Chinese or Korean names all run. A Pause that you set to MS or GCD now waits that long, so a sequence with one is slower than before; set it to one click for the old way. A Random loop plays each of its blocks once per pass, in a mixed order.</p>
+</div>
 </div>
 
 <h3>New in v2.4.27</h3>
@@ -1351,7 +1393,7 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 <h3>One badly stored sequence no longer takes the rest of the addon with it <span class="badge badge-new">NEW</span>
 </h3>
 
-<p>If a sequence ended up saved in a shape EMS did not expect, whether from an old import or a hand edited file, reading it could stop whatever was asking: activating it, saving it in the editor, the step count and step text on the tracker, and another addon asking about the sequence through the plugin interface, which could also be handed a step count that was plainly wrong. One of these sequences could also quietly empty itself, because rebuilding it read the steps back out of a shape that could not be read and wrote the empty result over the ones you had, leaving no steps and nothing on screen to say so. Those reads check the shape first now, so a sequence EMS cannot use is passed over and the steps it does have are left alone.</p>
+<p>If a sequence ended up saved in a shape EMS did not expect, whether from an old import or a hand edited file, reading it could stop whatever was asking: activating it, saving it in the editor, the step count and step text on the tracker, and another addon asking about the sequence through the plugin interface, which could also be handed a step count that was plainly wrong. One of these sequences could also empty itself, because rebuilding it read the steps back out of a shape that could not be read and wrote the empty result over the ones you had, leaving no steps and nothing on screen to say so. Those reads check the shape first now, so a sequence EMS cannot use is passed over and the steps it does have are left alone.</p>
 </div>
 
 <div class="feature-card">
@@ -1426,7 +1468,7 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 <h3>Editing or receiving someone else's sequence no longer makes it yours <span class="badge badge-new">NEW</span>
 </h3>
 
-<p>Several routes quietly transferred authorship. Opening an older sequence written by another player and pressing Save re-signed it under your name; a sequence arriving with no author at all was treated as new work created here; a sequence arriving from another player could claim you as its original author; and a duplicate of another player's sequence was read as your own work. An arriving sequence is now recorded as having come from elsewhere whatever it does or does not carry, and what the addon asks about follows the content rather than the signature, so a copy of a copy is still checked. EMS also stops answering other clients' requests for your sequence list or for a sequence's details with anything you did not write.</p>
+<p>Several routes changed whose sequence it was. Opening an older sequence written by another player and pressing Save re-signed it under your name; a sequence arriving with no author at all was treated as new work created here; a sequence arriving from another player could claim you as its original author; and a duplicate of another player's sequence was read as your own work. An arriving sequence is now recorded as having come from elsewhere whatever it does or does not carry, and what the addon asks about follows the content rather than the signature, so a copy of a copy is still checked. EMS also stops answering other clients' requests for your sequence list or for a sequence's details with anything you did not write.</p>
 </div>
 
 <div class="feature-card">
@@ -1435,7 +1477,7 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 <h3>The do-not-share mark survives duplicating, saving, renaming and a Raw tab edit <span class="badge badge-new">NEW</span>
 </h3>
 
-<p>A sequence whose author marked it do-not-share lost that mark when it was copied, and separately when it was saved, saved from a popup editor window, or renamed, so the one restriction the addon will not let you share around quietly lifted the first time you touched the sequence. All of those paths keep it now, and every sharing route refuses the copy exactly as it refuses the original. The mark and the attestation that goes with it are also fixed in the Raw tab, alongside the author name, the signature and the origin, so retyping the text cannot remove them. A sequence converted from another sequencer can no longer be duplicated at all, because a duplicate is stamped as yours and would have prompted for nothing.</p>
+<p>A sequence whose author marked it do-not-share lost that mark when it was copied, and separately when it was saved, saved from a popup editor window, or renamed, so the one restriction the addon will not let you share around was lifted the first time you touched the sequence. All of those paths keep it now, and every sharing route refuses the copy exactly as it refuses the original. The mark and the attestation that goes with it are also fixed in the Raw tab, alongside the author name, the signature and the origin, so retyping the text cannot remove them. A sequence converted from another sequencer can no longer be duplicated at all, because a duplicate is stamped as yours and would have prompted for nothing.</p>
 </div>
 </div>
 
@@ -2096,35 +2138,43 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 <section id="migration" class="reveal">
 <h2>Migration</h2>
 
-<p>GRIP-EMS imports sequences from other macro sequencer addons. Everything transfers: sequences, variables, step functions, metadata, multi-version data, and context overrides.</p>
+<p>Your sequences are yours, whichever addon they started in. GRIP-EMS takes over sequences with their versions, step orders, loops and If blocks, and with them your variables, macros, details and context settings.</p>
 
 <h3>In-Game Migration</h3>
 
-<p>If your previous sequencer is still installed and enabled:</p>
+<p>While your previous sequencer is installed and enabled:</p>
 
 <ol>
 <li>Open GRIP-EMS with <code>/gems</code></li>
 
 <li>Click <strong>Migrate</strong>
- in the sequence list, or type <code>/gems migrate</code></li>
+ in the sequence list</li>
 
-<li>Your sequences, variables and macros come over, with your keybinds, the sequences on your action bars and its settings. If you want none of its settings, use the button: its question has a box for them. What you have in EMS already stays as it is. A report in chat says what stayed behind, and why.</li>
+<li>Choose <strong>All Classes</strong> or <strong>Current Class Only</strong>. Clear <strong>Take over my settings</strong> if you want to keep your EMS settings as they are. The command <code>/gems migrate</code> always takes them along</li>
+
+<li>Read the report in chat. It names what came over, each action bar button that EMS filled, and what stayed behind with the reason</li>
 </ol>
+
+<p>Your keys come along for each spec and talent loadout. A key you already use in EMS stays yours. EMS fills the action bars of the spec and loadout you are playing, so switch to another one and migrate again for the rest. You can migrate again later: a sequence that an earlier migration brought over stays as it is, also under a new name, and a macro you edited keeps your text.</p>
+
+<h3>When its data is closed</h3>
+
+<p>From WoW patch 12.2 on, the saved data of your previous sequencer can be closed to other addons. The <strong>Migrate</strong> button and <code>/gems migrate</code> then open a window with the steps, and the command also does when you no longer have that addon. The page it names reads the saved file on your PC in your browser, sends nothing, and gives you one string with everything in it. Paste that string on its own into the import window and click <strong>Preview</strong>. Keep the string to yourself, because it also holds your keys, your settings and the names of your characters.</p>
 
 <h3>Clipboard Import</h3>
 
 <ol>
-<li>Export a sequence from your old addon to clipboard</li>
+<li>Export a sequence from your old addon or from a website</li>
 
 <li>In GRIP-EMS, run <code>/gems import</code></li>
 
-<li>Paste the string into the import window</li>
+<li>Paste the string into the import window. The text around it can stay</li>
 
-<li>Pick which sequences to import. Conflicts are colour-coded with skip, replace, and rename options per item.</li>
+<li>Pick which sequences to import. Conflicts are colour-coded, with skip, update or replace, rename and add as version for each sequence.</li>
 </ol>
 
 <div class="tip-box"><strong>Tip:</strong>
- GRIP-EMS auto-detects the format. EMS1 and GRIP1 (native), legacy serialised, and raw macrotext (/cast lines) are all supported.</div>
+ GRIP-EMS detects the format: its own strings, the strings of your previous sequencer (sealed ones too), and raw macrotext (/cast lines).</div>
 
 </section>
 
@@ -2316,10 +2366,10 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
  is a single macro step (the leaf node). <strong>Action (Interleave)</strong> adds one that fires every N steps, and <strong>Macro</strong> adds one whose text comes from a macro you pick</li>
 
 <li><strong>Loop</strong>
- plays its children with a step function of its own, as many times as its Repeat box says, up to 50</li>
+ plays its children with a step function of its own, as many times as its Repeat box says, up to 50. A Random loop plays each of its blocks once per pass, in a mixed order</li>
 
 <li><strong>Pause</strong>
- adds key presses that cast nothing</li>
+ adds key presses that cast nothing: a number of clicks, or as many as a time in MS or in global cooldowns takes at your click rate and haste</li>
 
 <li><strong>If</strong>
  has a True branch and a False branch, played on the condition in its Cond box</li>
@@ -2520,7 +2570,7 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 <section id="tempo" class="reveal">
 <h2>Tempo Advisor</h2>
 
-<p>The Tempo Advisor analyses your sequence to recommend an optimal click rate (milliseconds between keypresses). It starts with a theoretical estimate and gets more accurate as it learns from your actual play data.</p>
+<p>The Tempo Advisor analyses your sequence to recommend a click rate (milliseconds between keypresses). It starts with a theoretical estimate and gets more accurate as it learns from your actual play data.</p>
 
 <h3>4-Phase System</h3>
 
@@ -2547,9 +2597,9 @@ Phase 2: Theoretical Analysis</h4>
 
 <div class="phase-card">
 <h4><span class="phase-num">3</span>
-Phase 3: Empirical Learning</h4>
+Phase 3: Learning From Your Play</h4>
 
-<p>After 30 play samples from the ExecutionTracer, the advisor blends real data into the recommendation. The mix is 70% theoretical / 30% empirical. Stale CLEU data is detected and discarded automatically.</p>
+<p>After 30 play samples from the ExecutionTracer, the advisor blends real data into the recommendation. The mix is 70% estimate and 30% your own play. Stale CLEU data is detected and discarded automatically.</p>
 </div>
 
 <div class="phase-card">
@@ -2790,12 +2840,32 @@ Phase 4: Stored Recommendations</h4>
 <ol>
 <li>Run <code>/gems import</code> to open the import window</li>
 
-<li>Paste your sequence string (EMS1 or GRIP1, legacy, or raw macrotext)</li>
+<li>Paste your string, or a whole post with strings in it</li>
 
 <li>GRIP-EMS auto-detects the format</li>
 
 <li>A preview shows each sequence with metadata (author, spec, icon)</li>
 </ol>
+
+<h3>What You Can Paste <span class="badge badge-new">NEW</span></h3>
+
+<ul>
+<li>One string or several, with the post around them. EMS finds each string, also one that is wrapped across lines</li>
+
+<li>The sealed strings that websites export, for a sequence, a macro, a variable or a whole collection</li>
+
+<li>Strings from before Midnight, and a sequence pasted as a Lua table</li>
+
+<li>A sequence pack: the <strong>Packs</strong> button lists the packs that loaded with your previous sequencer</li>
+</ul>
+
+<h3>Lua Code in an Import <span class="badge badge-new">NEW</span></h3>
+
+<p>Variables, If blocks and steps of an import can hold Lua code. It does nothing until you have read it: after the import one window shows all of it, with <strong>Allow This Code</strong> and <strong>Not Now</strong>. Code you did not allow stays stored and turned off, and the Variables tab marks it. When allowed code changes later, EMS turns it off and asks again. A recommend function that comes with a shared sequence waits as well: open the Variants tab, click into the function, and then click outside it.</p>
+
+<h3>A Newer Copy <span class="badge badge-new">NEW</span></h3>
+
+<p>When you import a newer copy of a sequence from your previous sequencer, EMS adds the versions you do not have yet to the sequence you have. Your own versions and changes stay. The preview names the sequence it updates, even when the author renamed theirs.</p>
 
 <h3>Import Preview</h3>
 
@@ -2804,7 +2874,7 @@ Phase 4: Stored Recommendations</h4>
 <ul>
 <li>Sequence name, step count, step function, and metadata</li>
 
-<li>Conflict detection: if a sequence name already exists, you get Skip, Replace and Rename options</li>
+<li>Conflict detection: if a sequence name already exists, you get Skip, Update or Replace, Rename and Add as version</li>
 
 <li>Compare option: side-by-side diff against the existing sequence</li>
 </ul>
@@ -2885,7 +2955,7 @@ Phase 4: Stored Recommendations</h4>
 
 <h3>Security</h3>
 
-<p>Shared sequences are data only. They contain spell names, step functions, and metadata. No executable Lua code is transmitted or accepted. The import system validates all data before storing it.</p>
+<p>A shared sequence holds steps, spell names and details about its author, and it can bring variables with Lua code. That code runs only after you have read it in the review window and allowed it, and then only against a fixed list of read-only functions. EMS checks the shape of everything it receives before it stores it.</p>
 </section>
 
 <section id="tracker" class="reveal">
@@ -3155,7 +3225,7 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 <li><strong>Native screen-reader integration (NVDA / JAWS / VoiceOver).</strong> WoW does not expose its UI to Windows UIAutomation, Apple Accessibility, or any assistive-technology framework. Screen readers see WoW as opaque pixels. EMS compensates with the TTS output and the chat-frame emitter above.</li>
 <li><strong>Macro-pacing slowdown.</strong> Macro cadence is global-cooldown-bound. Slowing it below the GCD breaks the rotation.</li>
 <li><strong>Voice input or speech-to-sequence.</strong> No WoW API for speech recognition. Users route through Dragon or Talon as keyboard bridges; EMS sees those bridges as regular keyboard input.</li>
-<li><strong>Orientation and reflow (WCAG 1.3.4, 1.4.10).</strong> WoW is landscape-only with a fixed UI layout. The CSS-reflow concept does not map.</li>
+<li><strong>Orientation and reflow (WCAG 1.3.4, 1.4.10).</strong> WoW runs in a wide window with a fixed UI layout. The CSS-reflow concept does not map.</li>
 <li><strong>Detection of specific assistive tech</strong> (switch controllers, eye trackers, individual screen-reader brands). Those devices emit regular keyboard or mouse events through their driver; WoW cannot tell them apart. EMS exposes what Blizzard CVars reveal (<code>colorblindMode</code>, reduced-motion proxies, gamepad-detected) and stops there.</li>
 </ul>
 
@@ -3186,7 +3256,7 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 <section id="cvar" class="reveal">
 <h2>CVar Health</h2>
 
-<p>A management panel for 284 WoW console variables across 14 sections. Each variable has a recommended value and the CVar Health page tracks how far your settings deviate from optimal.</p>
+<p>A management panel for 284 WoW console variables across 14 sections. Each variable has a recommended value and the CVar Health page tracks how far your settings are from those values.</p>
 
 <h3>Health Score</h3>
 
@@ -3282,7 +3352,7 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 
 <p>WoW has a console variable called <code>SpellQueueWindow</code> that controls how many milliseconds early you can queue your next spell cast. Too low and you clip GCDs. Too high and you lose reaction time.</p>
 
-<p>The SQW Optimiser continuously measures your latency using EWMA (Exponentially Weighted Moving Average) smoothing with outlier rejection, then sets the SpellQueueWindow to an optimal value.</p>
+<p>The SQW Optimiser continuously measures your latency using EWMA (Exponentially Weighted Moving Average) smoothing with outlier rejection, then sets the SpellQueueWindow to match it.</p>
 
 <h3>Formula</h3>
 
@@ -3423,7 +3493,7 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 
 <h3>Execution Tracer</h3>
 
-<p>The execution tracer records per-step data (timestamp, step index, spell name, cast result, GCD state, and latency) and feeds it into the Tempo Advisor for empirical learning. It starts by itself whenever EMS loads or makes a sequence while the tracer is off, and the macro recorder starts it too.</p>
+<p>The execution tracer records per-step data (timestamp, step index, spell name, cast result, GCD state, and latency) and feeds it into the Tempo Advisor, which learns from it. It starts by itself whenever EMS loads or makes a sequence while the tracer is off, and the macro recorder starts it too.</p>
 
 <h3>Other Commands</h3>
 
@@ -3670,8 +3740,8 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 <div class="import-stage active" data-stage="0">
 <h3>Stage 1: Paste</h3>
 
-<p>Run <code>/gems import</code> and paste your sequence string. GRIP-EMS auto-detects the format (EMS1 or GRIP1, legacy, or raw macrotext).</p>
-<textarea class="mock-textarea" readonly>^1^T^N1^T^SSpecID^N253^SAuthor^SMrSataana^SStepFunction^SSequential^SKeyBind^SF5^Sstep1^S/cast Kill Command^Sstep2^S/cast Barbed Shot^Sstep3^S/cast Cobra Shot^t^t^^</textarea>
+<p>Run <code>/gems import</code> and paste your sequence string. GRIP-EMS finds each string in the text and detects its format.</p>
+<textarea class="mock-textarea" readonly>Here's my single target sequence, have fun: !EMS1!fZE9b5tAHIedDh0qdW8yJVkr5NDYwksHHI4D/ILN4TiwVMf5SBAH...</textarea>
 </div>
 
 <div class="import-stage" data-stage="1">
@@ -3696,7 +3766,7 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 <div class="mock-list-item"><span><strong>BM_SingleTarget</strong>
  <span class="mock-conflict">(exists)</span>
 </span>
-<span>Skip | Replace | Rename</span>
+<span>Skip | Replace | Rename | Add as version</span>
 </div>
 </div>
 
@@ -3904,7 +3974,7 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 </tr>
 
 <tr data-cat="Import/Export"><td><code>/gems import &lt;string&gt;</code></td>
-<td>Import a string at once, with no preview</td>
+<td>Import a string, or several at once, with no preview</td>
 <td>Import/Export</td>
 </tr>
 
@@ -4313,7 +4383,7 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 <section id="plugin-api" class="reveal">
 <h2>Plugin API</h2>
 
-<p>Third-party addons can register sequences with GRIP-EMS through the plugin API, <code>GRIPEMS.API</code>, version 5.</p>
+<p>Third-party addons can register sequences with GRIP-EMS through the plugin API, <code>GRIPEMS.API</code>, version 6.</p>
 
 <h3>Registration</h3>
 
@@ -4345,6 +4415,10 @@ end)</pre>
 <div class="tip-box"><strong>Tip:</strong>
  When one of your sequences already has a plugin sequence's name, EMS keeps yours, skips the plugin's and says so in chat.</div>
 
+<h3>Reusing Parts of EMS</h3>
+
+<p>Section 2A of the licence lets you copy and adapt parts of GRIP-EMS in a plugin of your own. The plugin has to need EMS to work, be free of charge, name GRIP - Enhanced Macro Sequencer and Sataana as the source, and hold too little of EMS to take its place. The full text is in the LICENSE file of the download.</p>
+
 </section>
 
 <section id="settings" class="reveal">
@@ -4370,7 +4444,7 @@ end)</pre>
 
 <div>The starting value of Reset on Combat End for a new sequence</div>
 
-<div class="setting-default">On</div>
+<div class="setting-default">Off</div>
 </div>
 
 <div class="setting-row">
@@ -5213,6 +5287,13 @@ end)</pre>
 </td>
 </tr>
 
+<tr><td><strong>v2.4.28</strong>
+</td>
+<td>Migrate reads what current versions of your previous sequencer save, with keys, action bar buttons, macros, variables and settings, and reports what stayed behind; sealed strings, several strings in one paste and linked copies import; strings from before Midnight and pasted Lua tables import; a way in for WoW patch 12.2, where that data can be closed; an imported sequence presses in the order its author built; imported Lua code runs only after you allowed it; the Repair window warns about a spell that can never cast; the step list acts on the step you see picked, and saves in a fight stay; every tooltip speaks your language; licence version 3 lets plugins reuse parts of EMS</td>
+<td><span class="badge badge-shipped">SHIPPED</span>
+</td>
+</tr>
+
 <tr><td><strong>Next</strong>
 </td>
 <td>Accessibility verification pass, locale translation batches</td>
@@ -5367,7 +5448,7 @@ end)</pre>
 </button>
 
 <div class="faq-a">
-<p>Yes. Use /gems import, paste the string, and GRIP-EMS auto-detects the format. Alternatively, if the old addon is still installed and enabled, click Migrate in the sequence list or type /gems migrate, and everything comes over in one go.</p>
+<p>Yes. Paste the string into /gems import, with or without the text around it. While your old addon is installed and enabled, /gems migrate takes everything over at once, with your keys and settings.</p>
 </div>
 </div>
 
@@ -5415,7 +5496,7 @@ end)</pre>
 </button>
 
 <div class="faq-a">
-<p>It starts with a theoretical estimate right away. After 30 play samples it blends in your actual data (70% theory, 30% empirical). You can see the confidence level, (est.) or (cal.), on the overlay.</p>
+<p>It starts with a theoretical estimate right away. After 30 play samples it blends in your actual data (70% estimate, 30% your own play). You can see the confidence level, (est.) or (cal.), on the overlay.</p>
 </div>
 </div>
 
