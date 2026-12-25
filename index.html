@@ -5,7 +5,7 @@ Not licensed for AI training or for reuse through AI tools. See LICENSE section 
 -->
 <!--
 Created: 2026-03-20
-Updated: 2026-12-25 (EMS v2.4.28: the version markers read v2.4.28, a New in v2.4.28 grid above v2.4.27 and a v2.4.28 roadmap row above Next; the Migration, Import and Export, P2P Sharing and Plugin API sections say what v2.4.28 does, and two colours match the addon's default palette; 2026-12-24 the Migration section and the /gems migrate row say what comes over; 2026-12-15 EMS v2.4.27: the version markers read v2.4.27, a New in v2.4.27 card above v2.4.26 and a v2.4.27 roadmap row above Next; earlier the same day EMS v2.4.26: the version markers read v2.4.26, a New in v2.4.26 card above v2.4.25 and a v2.4.26 roadmap row above Next; 2026-12-04 EMS v2.4.25 follow-up 1: the New in v2.4.25 card credits Rottn for the Class sort headers, and the card and the talent build section say a build's version follows a few seconds after the switch; earlier the same day EMS v2.4.25: the version markers read v2.4.25, a New in v2.4.25 card above v2.4.24 and a v2.4.25 roadmap row above Next; earlier the same day the Variants tab's steps box and Copy from version; earlier the same day a version per talent build and the full order of which version runs; 12.1.7 patch line; 2026-12-01)
+Updated: 2026-12-25 (EMS v2.4.29: the version markers read v2.4.29, a New in v2.4.29 grid above v2.4.28 and a v2.4.29 roadmap row above Next; 2026-12-25 EMS v2.4.28: the version markers read v2.4.28, a New in v2.4.28 grid above v2.4.27 and a v2.4.28 roadmap row above Next; the Migration, Import and Export, P2P Sharing and Plugin API sections say what v2.4.28 does, and two colours match the addon's default palette; 2026-12-24 the Migration section and the /gems migrate row say what comes over; 2026-12-15 EMS v2.4.27: the version markers read v2.4.27, a New in v2.4.27 card above v2.4.26 and a v2.4.27 roadmap row above Next; earlier the same day EMS v2.4.26: the version markers read v2.4.26, a New in v2.4.26 card above v2.4.25 and a v2.4.26 roadmap row above Next; 2026-12-04 EMS v2.4.25 follow-up 1: the New in v2.4.25 card credits Rottn for the Class sort headers, and the card and the talent build section say a build's version follows a few seconds after the switch; earlier the same day EMS v2.4.25: the version markers read v2.4.25, a New in v2.4.25 card above v2.4.24 and a v2.4.25 roadmap row above Next; earlier the same day the Variants tab's steps box and Copy from version; earlier the same day a version per talent build and the full order of which version runs; 12.1.7 patch line; 2026-12-01)
 WoW Patch at last update: 12.1.7 Midnight (Retail LIVE)
 -->
 <html lang="en">
@@ -13,7 +13,7 @@ WoW Patch at last update: 12.1.7 Midnight (Retail LIVE)
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="tdm-reservation" content="1">
-  <title>GRIP-EMS Guide v2.4.28 - The Free Macro Sequencer for World of Warcraft</title>
+  <title>GRIP-EMS Guide v2.4.29 - The Free Macro Sequencer for World of Warcraft</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
@@ -803,7 +803,7 @@ tr:hover td { background: rgba(235, 86, 110, 0.04); }
 <div class="sidebar-brand">
     <h1>GRIP-EMS</h1>
 
-<div class="version">v2.4.28 Guide</div>
+<div class="version">v2.4.29 Guide</div>
 
   </div>
 
@@ -926,7 +926,65 @@ tr:hover td { background: rgba(235, 86, 110, 0.04); }
 <section id="welcome" class="reveal">
 <div class="hero"><h1>GRIP - Enhanced Macro Sequencer</h1>
 <p class="tagline">The free macro sequencer for World of Warcraft. No paywalls. Every feature included.</p>
-<span class="version-badge">v2.4.28</span>
+<span class="version-badge">v2.4.29</span>
+</div>
+
+<h3>New in v2.4.29</h3>
+
+<div class="card-grid">
+<div class="feature-card">
+<div class="card-icon">&#129658;</div>
+
+<h3>A Health Check for your sequences <span class="badge badge-new">NEW</span>
+</h3>
+
+<p><code>/gems health</code> opens a page that lists what stops your sequences, what it means and what to do: a key that runs something else or nothing, a step the game refuses in combat, what your last five imports left out, a variable that waits for your review, or another macro sequencer beside EMS. Copy Report makes one text for a bug report, and the names of your characters, realms, guild and friends stay out of it. The page checks only out of combat, and only while you look at it.</p>
+</div>
+
+<div class="feature-card">
+<div class="card-icon">&#9000;</div>
+
+<h3>Bar buttons run by their key <span class="badge badge-new">NEW</span>
+</h3>
+
+<p>Migrate in v2.4.28 put the macro of a sequence on each bar button that had run it, and a press there did nothing: the game does not let a macro press a button that runs macro text of its own. Migrate now gives the key of such a button to its sequence, for each spec and loadout. If you moved over with v2.4.28, migrate once more to get the keys. A key that you use in EMS stays yours, and so does the key of a button that you filled with something else since.</p>
+</div>
+
+<div class="feature-card">
+<div class="card-icon">&#8617;</div>
+
+<h3>Undo covers the whole step list <span class="badge badge-new">NEW</span>
+</h3>
+
+<p>Ctrl+Z now also takes back a copy, a move, a step or block you added, a step you switched off and the text you typed. Tab and Shift-Tab move through the boxes of the editor again. A step holds 255 letters in every script, and the popup editor no longer cuts a long one.</p>
+</div>
+
+<div class="feature-card">
+<div class="card-icon">&#128274;</div>
+
+<h3>Variants are signed, donation links stay hidden <span class="badge badge-new">NEW</span>
+</h3>
+
+<p>The signature of a sequence now covers its Shift, Ctrl and Alt variants, so an import with a changed variant reads as Tampered. A sequence with variants that was shared before reads as Modified until its author saves it and shares it again. Links to donation services in texts from an import no longer show in the game; a short note says that one was hidden, and the saved text does not change.</p>
+</div>
+
+<div class="feature-card">
+<div class="card-icon">&#128268;</div>
+
+<h3>Older imports and plugins load cleanly <span class="badge badge-new">NEW</span>
+</h3>
+
+<p>A sequence that an older EMS imported with Lua in an If block works again, without red errors at login. EMS keeps that code as a variable and asks you whether it may run; until you allow it, the If plays its second branch. A sequence that a plugin brings no longer leaves one more macro in your list at each login. The extra ones go at your next login, but one on an action bar of your current specialization stays.</p>
+</div>
+
+<div class="feature-card">
+<div class="card-icon">&#128295;</div>
+
+<h3>A key plays what the sequence holds now <span class="badge badge-new">NEW</span>
+</h3>
+
+<p>Once you had pressed the key of a sequence, it went on with the old steps until the next <code>/reload</code> when you added or deleted a step, added a variant, switched the sequence off and on, or imported it again. Each sequence now keeps one button until you log out or reload, so its key, a <code>/click</code> line and the button of a plugin play the new steps at once. A sequence that you switch off or delete no longer casts when the button of a plugin still clicks it. A delete or a rename reaches the sequences that embed it, and a button name that becomes free goes to the sequence that was refused it. A sequence that you make in a fight is saved at once. The Single-Button Assistant no longer shows as &quot;Not in spellbook&quot;, and a step with it casts what the game suggests.</p>
+</div>
 </div>
 
 <h3>New in v2.4.28</h3>
@@ -2152,10 +2210,10 @@ tr:hover td { background: rgba(235, 86, 110, 0.04); }
 
 <li>Choose <strong>All Classes</strong> or <strong>Current Class Only</strong>. Clear <strong>Take over my settings</strong> if you want to keep your EMS settings as they are. The command <code>/gems migrate</code> always takes them along</li>
 
-<li>Read the report in chat. It names what came over, each action bar button that EMS filled, and what stayed behind with the reason</li>
+<li>Read the report in chat. It names what came over, each action bar button that now runs by its key, and what stayed behind with the reason</li>
 </ol>
 
-<p>Your keys come along for each spec and talent loadout. A key you already use in EMS stays yours. EMS fills the action bars of the spec and loadout you are playing, so switch to another one and migrate again for the rest. You can migrate again later: a sequence that an earlier migration brought over stays as it is, also under a new name, and a macro you edited keeps your text.</p>
+<p>Your keys come along for each spec and talent loadout, and so does the key of an action bar button that ran a sequence. A key you already use in EMS stays yours. The button itself gets the sequence's macro, which shows the step but cannot cast. EMS puts these macros only on the bars of the spec and loadout you are playing, so switch to another one and migrate again for the rest. You can migrate again later: a sequence that an earlier migration brought over stays as it is, also under a new name, and a macro you edited keeps your text.</p>
 
 <h3>When its data is closed</h3>
 
@@ -2230,7 +2288,7 @@ tr:hover td { background: rgba(235, 86, 110, 0.04); }
 
 <h3>Macro Stub</h3>
 
-<p>Each sequence creates a SecureActionButton at load time. This is the button that WoW fires when you press the keybind. The addon updates its macro text each keypress to point to the current step. The sequence's macro stub is a character macro, named with <code>GEMS:</code> in front, that clicks the button, so you can drag it to an action bar.</p>
+<p>Each sequence creates a SecureActionButton at load time. This is the button that WoW fires when you press the keybind. The addon updates its macro text each keypress to point to the current step. The sequence's macro stub is a character macro, named with <code>GEMS:</code> in front. On an action bar it shows the current step, but it cannot cast: the game does not let one macro press a button that runs another. The key you set in EMS runs the sequence.</p>
 
 <h3>Variables</h3>
 
@@ -3092,8 +3150,16 @@ Phase 4: Stored Recommendations</h4>
 <td>Bind a key to a sequence</td>
 </tr>
 
+<tr><td><code>/gems bind &lt;name&gt; &lt;key&gt; --add</code></td>
+<td>Bind one more key and keep the others</td>
+</tr>
+
 <tr><td><code>/gems unbind &lt;name&gt;</code></td>
-<td>Remove the keybind</td>
+<td>Remove every key</td>
+</tr>
+
+<tr><td><code>/gems unbind &lt;name&gt; &lt;key&gt;</code></td>
+<td>Remove one key</td>
 </tr>
 
 <tr><td><code>/gems binds</code></td>
@@ -3123,11 +3189,11 @@ Phase 4: Stored Recommendations</h4>
 
 <h3>Gamepad Support</h3>
 
-<p>Controller and gamepad keybinds are supported with ConsolePort detection. If you use a gamepad, GRIP-EMS detects ConsolePort and maps binds to controller buttons.</p>
+<p>Controller and gamepad keybinds are supported with ConsolePort detection. If you use a gamepad, GRIP-EMS detects ConsolePort and maps binds to controller buttons. Clear a button that runs a sequence in the game's own key bindings of that character, or ConsolePort can take it back.</p>
 
 <h3>How Macro Stubs Work</h3>
 
-<p>Each sequence has a SecureActionButton, and its macro stub is a character macro named with <code>GEMS:</code> in front that clicks the button. When you bind a key, GRIP-EMS points that key at the button. The binding is a temporary override. It never touches your saved WoW keybinds. In vehicles and pet battles the overrides suspend automatically; while skyriding, keys stay live for dismount-to-cast when Auto Dismount in Flight is on (see Skyriding above).</p>
+<p>Each sequence has a SecureActionButton, and its macro stub is a character macro named with <code>GEMS:</code> in front. On an action bar the stub shows the step and casts nothing, so a sequence needs a key. When you bind a key, GRIP-EMS points that key at the button. The binding is a temporary override. It never touches your saved WoW keybinds. In vehicles and pet battles the overrides suspend automatically; while skyriding, keys stay live for dismount-to-cast when Auto Dismount in Flight is on (see Skyriding above).</p>
 </section>
 
 <section id="accessibility" class="reveal">
@@ -3209,7 +3275,7 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 <table>
 <tr><th>Addon</th><th>Coexists</th><th>Notes</th></tr>
 <tr><td>BlindSlash</td><td>Yes</td><td>EMS TTS speaks step announcements. The chat-frame emitter pipes state into a dedicated chat-frame slot (default frame 9) for BlindSlash to parse.</td></tr>
-<tr><td>ConsolePort</td><td>Yes</td><td>Detected at login via the gamepad-detected flag. The keybind UI accepts gamepad buttons without extra config.</td></tr>
+<tr><td>ConsolePort</td><td>Yes</td><td>Detected at login via the gamepad-detected flag. The keybind UI accepts gamepad buttons. A button that runs a sequence must not be bound in the game's own key bindings of that character as well, or ConsolePort can take it back.</td></tr>
 <tr><td>DialogueUI</td><td>Yes</td><td>No shared UI surface.</td></tr>
 <tr><td>Leatrix Plus</td><td>Yes</td><td>No shared UI surface. Leatrix's own cursor-enhancement options are a good choice for users who want more cursor textures than EMS ships.</td></tr>
 <tr><td>ElvUI</td><td>Yes</td><td>EMS owns its own frames. Anchor the main window inside an ElvUI layout normally.</td></tr>
@@ -3517,9 +3583,15 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 <tr><td><code>/gems status</code></td>
 <td>Show a status report: active sequences, character macros, key-down and spell queue settings, queued changes, keybinds, click rate, talent loadout and CVar health</td>
 </tr>
+
+<tr><td><code>/gems health</code></td>
+<td>Open the Health Check page: what stops your sequences, what to do about it, and a report to paste into a bug report</td>
+</tr>
 </table>
 
 <h3>Reporting a Bug</h3>
+
+<p>Start with the Health Check: type <code>/gems health</code>, press Copy Report and paste the text into your bug report.</p>
 
 <p>When something needs a developer's eyes, your settings file is the fastest way to get it fixed. The file is <code>GRIP-EMS.lua</code>, with <code>GRIP-EMS.lua.bak</code> next to it as the previous save.</p>
 
@@ -3787,7 +3859,7 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 <section id="commands" class="reveal">
 <h2>Slash Commands</h2>
 
-<p>All 61 slash commands at a glance. Type <code>/gems help</code> in-game for a quick reference.</p>
+<p>All 62 slash commands at a glance. Type <code>/gems help</code> in-game for a quick reference.</p>
 
 <div class="cmd-filter-wrap"><input type="text" class="cmd-filter" id="cmd-filter" placeholder="Filter commands..." oninput="filterCommands()"></div>
 
@@ -3815,6 +3887,11 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 
 <tr data-cat="Basic"><td><code>/gems status</code></td>
 <td>Show a status report: active sequences, character macros, key-down and spell queue settings, queued changes, keybinds, click rate, talent loadout and CVar health</td>
+<td>Basic</td>
+</tr>
+
+<tr data-cat="Basic"><td><code>/gems health</code></td>
+<td>Open the Health Check page: what stops your sequences, what to do about it, and a report to paste into a bug report</td>
 <td>Basic</td>
 </tr>
 
@@ -3932,8 +4009,18 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 <td>Keybinds</td>
 </tr>
 
+<tr data-cat="Keybinds"><td><code>/gems bind &lt;name&gt; &lt;key&gt; --add</code></td>
+<td>Bind one more key to a sequence and keep its others</td>
+<td>Keybinds</td>
+</tr>
+
 <tr data-cat="Keybinds"><td><code>/gems unbind &lt;name&gt;</code></td>
-<td>Remove keybind from a sequence</td>
+<td>Remove every key from a sequence</td>
+<td>Keybinds</td>
+</tr>
+
+<tr data-cat="Keybinds"><td><code>/gems unbind &lt;name&gt; &lt;key&gt;</code></td>
+<td>Remove one key from a sequence</td>
 <td>Keybinds</td>
 </tr>
 
@@ -4383,7 +4470,7 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 <section id="plugin-api" class="reveal">
 <h2>Plugin API</h2>
 
-<p>Third-party addons can register sequences with GRIP-EMS through the plugin API, <code>GRIPEMS.API</code>, version 6.</p>
+<p>Third-party addons can register sequences with GRIP-EMS through the plugin API, <code>GRIPEMS.API</code>, version 7.</p>
 
 <h3>Registration</h3>
 
@@ -4399,6 +4486,14 @@ GRIPEMS.API:RegisterSequences("MyAddon", "1.0", seqNames, sequenceTable)</pre>
 end)</pre>
 
 <p><code>On</code> subscribes to an event that <code>GRIPEMS.API:ListEvents()</code> names and returns a handle for <code>Off</code>. The handler gets the event's data, not its name.</p>
+
+<h3>Restyling</h3>
+
+<pre>GRIPEMS.API.UI:OnWindowBuilt(function(windowId, frame, parts)
+  -- runs once for each EMS window, when it is built
+end)</pre>
+
+<p><code>GRIPEMS.API.UI:GetWindowParts()</code> lists the windows and the names of the parts your function gets for each. Those names stay the same in later versions. An error in your function cannot stop a window from opening.</p>
 
 <h3>Format Requirements</h3>
 
@@ -5294,6 +5389,13 @@ end)</pre>
 </td>
 </tr>
 
+<tr><td><strong>v2.4.29</strong>
+</td>
+<td>The Health Check page (<code>/gems health</code>) lists what stops your sequences and makes a report for a bug post without the names of your characters, guild and friends; the key of a sequence plays the new steps at once after a change, where it went on with the old ones until a <code>/reload</code>; Migrate gives the key of a bar button to its sequence, where v2.4.28 left a button that did nothing; links to donation services in imported text are hidden on screen; signatures cover the Shift, Ctrl and Alt variants; Ctrl+Z covers copies, moves, added and disabled steps and typed text; a step holds 255 letters in every script; a sequence that is switched off or deleted no longer casts through the button of a plugin; an If with Lua from an older import works again; a plugin's sequence keeps one macro; <code>/gems test</code> leaves the health bar its numbers; plugin API version 7 with a hook for each window and the blocks of a sequence</td>
+<td><span class="badge badge-shipped">SHIPPED</span>
+</td>
+</tr>
+
 <tr><td><strong>Next</strong>
 </td>
 <td>Accessibility verification pass, locale translation batches</td>
@@ -5370,7 +5472,7 @@ end)</pre>
 
 <div class="glossary-term"><strong>Macro Stub</strong>
 
-<p>A character macro, named with GEMS: in front, that clicks a sequence's SecureActionButton. The button is created at load time to execute the sequence, and keybinds attach to it.</p>
+<p>A character macro, named with GEMS: in front, that shows the step of its sequence on an action bar and casts nothing there. The sequence itself runs on a SecureActionButton that is created at load time, and keybinds attach to that button.</p>
 </div>
 
 <div class="glossary-term"><strong>Off-GCD</strong>
