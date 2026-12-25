@@ -5,7 +5,7 @@ Not licensed for AI training or for reuse through AI tools. See LICENSE section 
 -->
 <!--
 Created: 2026-03-20
-Updated: 2026-12-15 (EMS v2.4.27: the version markers read v2.4.27, a New in v2.4.27 card above v2.4.26 and a v2.4.27 roadmap row above Next; earlier the same day EMS v2.4.26: the version markers read v2.4.26, a New in v2.4.26 card above v2.4.25 and a v2.4.26 roadmap row above Next; 2026-12-04 EMS v2.4.25 follow-up 1: the New in v2.4.25 card credits Rottn for the Class sort headers, and the card and the talent build section say a build's version follows a few seconds after the switch; earlier the same day EMS v2.4.25: the version markers read v2.4.25, a New in v2.4.25 card above v2.4.24 and a v2.4.25 roadmap row above Next; earlier the same day the Variants tab's steps box and Copy from version; earlier the same day a version per talent build and the full order of which version runs; 12.1.7 patch line; 2026-12-01)
+Updated: 2026-12-24 (the Migration section and the /gems migrate row say what comes over; 2026-12-15 EMS v2.4.27: the version markers read v2.4.27, a New in v2.4.27 card above v2.4.26 and a v2.4.27 roadmap row above Next; earlier the same day EMS v2.4.26: the version markers read v2.4.26, a New in v2.4.26 card above v2.4.25 and a v2.4.26 roadmap row above Next; 2026-12-04 EMS v2.4.25 follow-up 1: the New in v2.4.25 card credits Rottn for the Class sort headers, and the card and the talent build section say a build's version follows a few seconds after the switch; earlier the same day EMS v2.4.25: the version markers read v2.4.25, a New in v2.4.25 card above v2.4.24 and a v2.4.25 roadmap row above Next; earlier the same day the Variants tab's steps box and Copy from version; earlier the same day a version per talent build and the full order of which version runs; 12.1.7 patch line; 2026-12-01)
 WoW Patch at last update: 12.1.7 Midnight (Retail LIVE)
 -->
 <html lang="en">
@@ -2100,15 +2100,15 @@ tr:hover td { background: rgba(233, 69, 96, 0.04); }
 
 <h3>In-Game Migration</h3>
 
-<p>If your old addon is still installed:</p>
+<p>If your previous sequencer is still installed and enabled:</p>
 
 <ol>
 <li>Open GRIP-EMS with <code>/gems</code></li>
 
 <li>Click <strong>Migrate</strong>
- in the sequence list</li>
+ in the sequence list, or type <code>/gems migrate</code></li>
 
-<li>Everything transfers automatically with a report in chat</li>
+<li>Your sequences, variables and macros come over, with your keybinds, the sequences on your action bars and its settings. If you want none of its settings, use the button: its question has a box for them. What you have in EMS already stays as it is. A report in chat says what stayed behind, and why.</li>
 </ol>
 
 <h3>Clipboard Import</h3>
@@ -3919,7 +3919,7 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 </tr>
 
 <tr data-cat="Import/Export"><td><code>/gems migrate</code></td>
-<td>Migrate sequences from a compatible sequencer</td>
+<td>Bring everything over from your previous sequencer</td>
 <td>Import/Export</td>
 </tr>
 
@@ -5367,7 +5367,7 @@ end)</pre>
 </button>
 
 <div class="faq-a">
-<p>Yes. Use /gems import, paste the string, and GRIP-EMS auto-detects the format. Alternatively, if the old addon is still installed, use /gems migrate to transfer everything in one click.</p>
+<p>Yes. Use /gems import, paste the string, and GRIP-EMS auto-detects the format. Alternatively, if the old addon is still installed and enabled, click Migrate in the sequence list or type /gems migrate, and everything comes over in one go.</p>
 </div>
 </div>
 
