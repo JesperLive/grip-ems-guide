@@ -1754,10 +1754,10 @@ tr:hover td { background: rgba(235, 86, 110, 0.04); }
 <div class="feature-card">
 <div class="card-icon">&#9000;</div>
 
-<h3>Key Down Casting Turns Itself On <span class="badge badge-new">NEW</span>
+<h3>Key Down Casting <span class="badge badge-new">NEW</span>
 </h3>
 
-<p>The macro engine only steps forward when the game is set to cast on key press. That is the ActionButtonUseKeyDown setting, and while it sits at 0 a sequence looks like it does nothing at all. Nearly every report of the addon doing nothing came down to that one value. EMS now sets it on at every login, so a fresh install just works and you don't have to go hunting through the game settings first. Its row is gone from the CVar Health dashboard, since a setting the addon requires and keeps on for you isn't a recommendation.</p>
+<p>This release turned Key Down Casting (the ActionButtonUseKeyDown game setting) on at every login and took its row out of the CVar Health dashboard. Since v2.4.31 EMS leaves the setting alone: your sequence keys, the macro on an action bar and the Run button work with it on and with it off.</p>
 </div>
 </div>
 
@@ -3382,7 +3382,7 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 <section id="cvar" class="reveal">
 <h2>CVar Health</h2>
 
-<p>A management panel for 284 WoW console variables across 14 sections. Each variable has a recommended value and the CVar Health page tracks how far your settings are from those values.</p>
+<p>A management panel for 300 WoW console variables across 14 sections. Most variables have a recommended value, and the CVar Health page tracks how far your settings are from those values. A few, such as the Screen Narrator, are a matter of need or taste. They have no recommended value and do not count in the score.</p>
 
 <h3>Health Score</h3>
 
@@ -3641,7 +3641,7 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 </tr>
 
 <tr><td><code>/gems status</code></td>
-<td>Show a status report: active sequences, character macros, key-down and spell queue settings, queued changes, keybinds, click rate, talent loadout and CVar health</td>
+<td>Show a status report: active sequences, character macros, spell queue window, queued changes, keybinds, click rate, talent loadout and CVar health</td>
 </tr>
 
 <tr><td><code>/gems health</code></td>
@@ -3946,7 +3946,7 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 </tr>
 
 <tr data-cat="Basic"><td><code>/gems status</code></td>
-<td>Show a status report: active sequences, character macros, key-down and spell queue settings, queued changes, keybinds, click rate, talent loadout and CVar health</td>
+<td>Show a status report: active sequences, character macros, spell queue window, queued changes, keybinds, click rate, talent loadout and CVar health</td>
 <td>Basic</td>
 </tr>
 
@@ -5206,7 +5206,7 @@ end)</pre>
 
 <tr><td><strong>v2.3.14</strong>
 </td>
-<td>Key Down Casting is set on at every login so a fresh install works without changing a game setting first, and its CVar Health row is removed.</td>
+<td>Key Down Casting is set on at every login (until v2.4.31, which leaves the setting alone), and its CVar Health row is removed.</td>
 <td><span class="badge badge-shipped">SHIPPED</span>
 </td>
 </tr>
