@@ -3706,7 +3706,7 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 <li><strong>Say when a key runs no sequence.</strong> You press a keyboard key that you gave to a sequence and none runs, for example in a vehicle. Mouse buttons are not watched.</li>
 </ul>
 
-<p>The alerts have their own volume and voice, and <strong>Hear an alert</strong> plays a sample. They use the text-to-speech of the game, so they work when the combat audio alerts of the game are off. EMS leaves a few seconds between two alerts and does not repeat one while the same thing goes on. If the game finds no voice on your computer, the section says so. With <strong>Emit state to chat window</strong> on, the alerts are written there too.</p>
+<p>The alerts have their own volume and voice, and <strong>Hear an alert</strong> plays a sample. They use the text-to-speech of the game, so they work when the combat audio alerts of the game are off. You can also pick <strong>Combat Audio Alerts</strong> in the <strong>Alert voice</strong> list. Then they speak with the voice, the speed and the volume that you set for them in the game, and while they are off there, EMS uses the voice of the game. EMS leaves a few seconds between two alerts and does not repeat one while the same thing goes on. If the game finds no voice on your computer, the section says so. With <strong>Emit state to chat window</strong> on, the alerts are written there too.</p>
 
 <h3>Theming</h3>
 
@@ -4080,6 +4080,8 @@ This page lists the accessibility features EMS ships. Things the WoW addon API d
 <p>After a fight, type <code>/gems refused</code> or press Refused Casts on the Health Check page. For each sequence you see how many presses sent a cast, how many came during the global cooldown, and how many the game refused. Under the refused ones stand the reasons in the words of the game, for example Not enough rage, with the most frequent one first.</p>
 
 <p>A press during the global cooldown is normal when you press quickly. No answer from the game means that the step had nothing to cast at that moment. A refusal that fits no press of a sequence, or an answer that fits presses of two sequences, is counted at the bottom and added to neither. The page keeps the last 10 fights until you log out or reload, and it counts from the moment the fight begins, so the press that starts a fight is not in it.</p>
+
+<p>The page also says when a sequence meets each cast with the same steps. You press many times between two casts, and when those presses make one or two whole rounds of the sequence, the same few steps send every cast and the others wait. Add or remove a step, or press a little faster or slower. The chat says it too, once for each sequence until you log out or reload, and a box in the settings turns that line off.</p>
 
 <h3>Reporting a Bug</h3>
 
